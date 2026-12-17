@@ -87,7 +87,7 @@ jobs:
           enable-cache: false
 
       # NOTE: Keep cibuildwheel version in sync with pyproject.toml
-      - uses: pypa/cibuildwheel@b3395e271a35f73dad77f21802abe9b986dfe299 # v4.3.1
+      - uses: pypa/cibuildwheel@c00fd09edf27d24e38c7ca523f71e198115bee93 # v4.4.0
         with:
           only: ${{ matrix.only }}
 
