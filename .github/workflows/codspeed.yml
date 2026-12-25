@@ -48,7 +48,7 @@ jobs:
       run: uv sync --all-extras --all-groups
 
     - name: Run benchmarks
-      uses: CodSpeedHQ/action@c4fd08a3a159bd0cc208da1e0edf32b8c47d75e5 # v5.4.0
+      uses: CodSpeedHQ/action@3035313c2eadbc2a714709ef24bffd2f82b9c469 # v5.8.2
       with:
         mode: simulation
         run: just benchmarks
